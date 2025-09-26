@@ -1,1 +1,2 @@
 # greenhouse2
+The agricultural greenhouse dataset can be downloaded from (https://doi.org/10.6084/m9.figshare.28546898.v1). The elevation data uses the Copernicus DEM data with a resolution of 30 meters, which can be downloaded from (https://doi.org/10.6084/m9.figshare.28546799.v1). The traffic road network can be obtained from (https://doi.org/10.6084/m9.figshare.28546979.v1). The population density data can be obtained from (https://doi.org/10.6084/m9.figshare.28546901.v1).
